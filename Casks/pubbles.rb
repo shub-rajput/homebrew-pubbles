@@ -1,6 +1,6 @@
 cask "pubbles" do
-  version "1.5.0"
-  sha256 "ce1da6001bb961709a2ccb9bd1518bd262ce5879d810bbfa38b9a95bc24c6bff"
+  version "1.5.1"
+  sha256 "e29039f02d45f0bc88193fb2347916e33cc89ca19833107fa40b381b9c30cac6"
 
   url "https://dl.pubbles.app/mac/#{version}/Pubbles_v#{version}.zip"
   name "Pubbles"
